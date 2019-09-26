@@ -50,3 +50,5 @@ $> yarn test
 Before each commit, a precommit script is run automatically to ensure all tests pass and all JavaScript code follows the [Airbnb style guide][airbnb-style]
 
 To do this step manually, run `yarn precommit` after staging files.
+
+[yarn-link]: https://yarnpkg.com/
